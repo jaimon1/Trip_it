@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title><%= title %></title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/login.css">
+  <style>
+    .dashboard {
+      min-height: 100vh;
+      background: linear-gradient(180deg, #fafbfa 0%, #fff 100%);
+    }
+    .dashboard-header {
+      background: var(--forest-green);
+      color: var(--white);
+      padding: 1.25rem 2rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      box-shadow: 0 2px 8px rgba(46, 74, 53, 0.2);
+    }
+    .dashboard-header h1 {
+      font-size: 1.35rem;
+      font-weight: 600;
+    }
+    .dashboard-header a {
+      color: rgba(255,255,255,0.9);
+      text-decoration: none;
+      font-size: 0.9rem;
+    }
+    .dashboard-header a:hover { color: var(--white); text-decoration: underline; }
+    .dashboard-main {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 2rem;
+    }
+    .welcome-card {
+      background: var(--white);
+      border-radius: var(--radius-lg);
+      padding: 2rem;
+      box-shadow: var(--shadow-md);
+      border: 1px solid var(--border-light);
+    }
+    .welcome-card h2 {
+      color: var(--text-dark);
+      font-size: 1.5rem;
+      margin-bottom: 0.5rem;
+    }
+    .welcome-card p {
+      color: var(--text-muted);
+      font-size: 1rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="dashboard">
+    <header class="dashboard-header">
+      <h1>Trip It – Admin</h1>
+      <a href="/admin/logout">Logout</a>
+    </header>
+    <main class="dashboard-main">
+      <div class="welcome-card">
+        <h2>Welcome, <%= admin.name %>.</h2>
+        <p>Signed in as <%= admin.email %></p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
